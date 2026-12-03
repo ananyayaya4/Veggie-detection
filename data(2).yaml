@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 10
+names: ['Brokoli', 'Cabai', 'Daging Ayam', 'Daging Sapi', 'Jagung', 'Lemon', 'Nanas', 'Telur', 'Timun', 'Wortel']
+
+roboflow:
+  workspace: awan-workspace
+  project: food-ingredients-5iegm
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/awan-workspace/food-ingredients-5iegm/dataset/1
